@@ -1,0 +1,64 @@
+body {
+  /*sitcky footer*/
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+h1,
+header,
+footer,
+div,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.main {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    flex-grow:1; /*sitcky footer*/
+}
+
+.header {
+    height: 50%;
+}
+
+.content {
+    color: #ffffff;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+}
+
+.img__globe {
+    grid-column: 3 / span 5;
+    grid-row: 2;
+    z-index: -1;
+    align-self: center;
+    margin-left:10vh; /* костыль для центрирования глобуса*/
+}
+
+.title {
+    font-family:'Times New Roman', Times, serif;
+    font-size: 200px;
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: 15px 15px #00000081;
+}
+
+.title__grid-first{
+    grid-column: 3;
+    grid-row: 2/2;
+}
+
+.title__grid-second{
+    grid-column: 4;
+    grid-row: 2/2;
+    align-self: end;
+}
+
+.footer {
+    height: 50%;
+}
